@@ -1,0 +1,87 @@
+{
+ "title": "Crop disease app for Kerala farmers — does it already exist?",
+ "headline": "Plantix already does photo-to-treatment in Indian languages; your gap is Kerala-specific crops, Malayalam and true offline use",
+ "score": 38,
+ "summary": "Photo-based crop disease diagnosis with treatment advice is a crowded space: Plantix has millions of users and Indian-language support, and Kerala's own government app Kathir already lets farmers send pest and disease photos to agricultural officers. What is genuinely thin is offline diagnosis on Kerala's main crops (banana, pepper, coconut) with Malayalam treatment advice, since Plantix needs a connection to identify and its offline mode only caches reference content. Your eight-week solo build can compete on that narrow slice, not on general disease detection.",
+ "highlights": [
+  "Plantix",
+  "Very crowded",
+  "Offline Malayalam, three crops"
+ ],
+ "items": [
+  {
+   "name": "Plantix (PEAT GmbH)",
+   "link": "https://www.trendingaitools.com/ai-tools/plantix",
+   "fit": 88,
+   "facts": "German company PEAT GmbH; app with 400+ diseases, ~10 million users, trained on tens of millions of farm photos across Asia and Africa.",
+   "good": "Huge image base, broad crop coverage, community expert forum, and Indian languages including Hindi, Telugu, Tamil, Marathi and Bengali.",
+   "watch": "Identification needs a connection — offline mode only lets you capture the photo and upload later, and the offline library is reference content. Malayalam is not listed among its languages.",
+   "link_dropped": false,
+   "general": false,
+   "verified": true
+  },
+  {
+   "name": "Kathir (Kerala Government)",
+   "link": "https://english.mathrubhumi.com/features/agriculture/features-of-kathir-app-and-web-portal-by-kerala-government-a-boost-to-farmers-fc0a8b78",
+   "fit": 72,
+   "facts": "Kerala government app and web portal launched 2024; includes a 'plant doctor' where farmers photograph pests and diseases and send them to agricultural officers.",
+   "good": "Official, free, tied to schemes, soil testing and local weather, and already in farmers' hands in Kerala.",
+   "watch": "It routes photos to a human officer rather than diagnosing on the phone, so it depends on officer availability — exactly the gap your user has. No offline diagnosis.",
+   "link_dropped": false,
+   "general": false,
+   "verified": true
+  },
+  {
+   "name": "iFarmer crop disease detection",
+   "link": "https://ifarmer.in/features/crop-disease-detection",
+   "fit": 80,
+   "facts": "Indian agri platform; claims leaf-photo diagnosis in about 3 seconds with 96.4% field accuracy across 50+ tropical crops, with chemical doses and organic remedies in local languages.",
+   "good": "Explicitly targets Indian farmers, covers tropical crops and gives dosage-level treatment advice in local languages.",
+   "watch": "Cloud-based service, so it assumes connectivity; no mention of Malayalam or of working offline in low-coverage farms.",
+   "link_dropped": false,
+   "general": false,
+   "verified": true
+  },
+  {
+   "name": "Black pepper CNN diagnosis (Kerala, Phytopathology Research)",
+   "link": "https://doi.org/10.1186/s42483-024-00305-1",
+   "fit": 55,
+   "facts": "Peer-reviewed study that collected 2,786 black pepper leaf images from farms across Kerala and trained a CNN to detect anthracnose and foot rot.",
+   "good": "Proves the exact Kerala pepper problem is solvable, and shows a realistic image count (a few thousand) is enough for three classes.",
+   "watch": "A research model, not a farmer-facing app: no Malayalam, no offline deployment, no treatment guidance.",
+   "link_dropped": false,
+   "general": false,
+   "verified": true
+  },
+  {
+   "name": "PlantVillage dataset",
+   "link": "https://huggingface.co/datasets/Amit1322/PlantVillage/blob/main/README.md",
+   "fit": 45,
+   "facts": "Open dataset of 54,306 healthy and diseased leaf images across 14 crop species and 26 diseases, from Mohanty et al. 2016.",
+   "good": "Free, large and easy to start with; a standard baseline for any leaf classifier.",
+   "watch": "Lab images with uniform backgrounds; a cited field-image study (FieldPlant, IEEE) notes models trained on it perform poorly on real field photos with complex backgrounds.",
+   "link_dropped": false,
+   "general": false,
+   "verified": true
+  },
+  {
+   "name": "Banana Leaf Disease Image Dataset 2026 (Mendeley Data)",
+   "link": "https://data.mendeley.com/datasets/cm8zf62kzh/2",
+   "fit": 50,
+   "facts": "6,117 smartphone photos of banana leaves at multiple angles and disease stages, collected in Chittagong, Bangladesh; published October 2026.",
+   "good": "Real phone photos rather than lab shots, with early and advanced stages — closer to what your farmers will send.",
+   "watch": "Bangladesh varieties and conditions, not Kerala; and it covers banana only, leaving pepper and coconut to source separately.",
+   "link_dropped": false,
+   "general": false,
+   "verified": true
+  }
+ ],
+ "actions": [
+  "Make offline the headline feature, not a footnote: ship a small on-device model (quantised, a few MB) that names the disease with no signal and queues the photo for later sync. Plantix identifies in the cloud, so this is a real difference you can demo in airplane mode.",
+  "Narrow to three crops and the few diseases that actually cost Kerala farmers money — banana (sigatoka, panama wilt), pepper (anthracnose, foot rot), coconut (root wilt, bud rot) — and write the treatment advice yourself with a local Krishi Bhavan officer, in Malayalam, with doses and organic options.",
+  "Solve the photo problem by partnering rather than scraping: ask Krishi Bhavan offices, the Kerala Agricultural University extension wing and farmer producer organisations for field photos, and use the published Kerala pepper set (2,786 images) plus the 2026 banana set as a starting base, then collect a few hundred of your own per crop with farmer consent."
+ ],
+ "sources": [],
+ "question": "Has anyone already built my project idea?",
+ "made": "25 December 2026"
+}
